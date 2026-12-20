@@ -49,7 +49,7 @@ Requires Ubuntu Linux, Bash, systemd, Git, curl, and `distro-info`.
    systemctl list-timers --all server-health-check.timer
    ```
 
-Reports run Sundays at 04:30 in the server's timezone, including when healthy.
+Reports run Mondays at 04:30 in the server's timezone, including when healthy.
 Missed schedules run after downtime. Keep the checkout root-owned and not writable by other users.
 
 ## Performed checks
